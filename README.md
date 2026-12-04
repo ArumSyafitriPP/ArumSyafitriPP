@@ -14,7 +14,7 @@
 <!-- SOCIAL MEDIA -->
 
 [![Instagram](https://img.shields.io/badge/Instagram-F3D6DE?style=for-the-badge&logo=instagram&logoColor=4E6652)](https://www.instagram.com/arumsyfitrii?cnvx=YWo2dmxnZXJ6ZDU5)
-[![Email](https://img.shields.io/badge/Email-F3D6DE?style=for-the-badge&logo=gmail&logoColor=4E6652)](mailto:arumsyafitrii11@gmail.com)
+[![Email](https://img.shields.io/badge/Email-F3D6DE?style=for-the-badge&logo=gmail&logoColor=4E6652)](https://mail.google.com/mail/?view=cm&fs=1&to=arumsyafitrii11@gmail.com)
 
 </div>
 
