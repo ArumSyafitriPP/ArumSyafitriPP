@@ -90,12 +90,6 @@ are essential to personal and professional development.
 
 *“Progress begins with the willingness to learn.”*
 
-<br>
-
-![Profile Views](https://komarev.com/ghpvc/?username=ArumSyafitriPP&color=a9c3a7&style=flat-square&label=Profile+Views)
-
-<br>
-
 **Thank you for visiting my profile.**
 
 *Always curious. Always learning.*
