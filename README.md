@@ -13,9 +13,8 @@
 
 <!-- SOCIAL MEDIA -->
 
-[![Instagram](https://img.shields.io/badge/Instagram-F3D6DE?style=for-the-badge&logo=instagram&logoColor=4E6652)](https://instagram.com/USERNAME_INSTAGRAM)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-DDE8DA?style=for-the-badge&logo=linkedin&logoColor=4E6652)](https://linkedin.com/in/USERNAME_LINKEDIN)
-[![Email](https://img.shields.io/badge/Email-F3D6DE?style=for-the-badge&logo=gmail&logoColor=4E6652)](mailto:EMAIL_KAMU)
+[![Instagram](https://img.shields.io/badge/Instagram-F3D6DE?style=for-the-badge&logo=instagram&logoColor=4E6652)](https://www.instagram.com/arumsyfitrii?cnvx=YWo2dmxnZXJ6ZDU5)
+[![Email](https://img.shields.io/badge/Email-F3D6DE?style=for-the-badge&logo=gmail&logoColor=4E6652)](mailto:arumsyafitrii11@gmail.com)
 
 </div>
 
