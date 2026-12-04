@@ -84,19 +84,6 @@ are essential to personal and professional development.
 
 ---
 
-## 04 / Connect With Me
-
-I'm always open to new learning opportunities,
-meaningful connections, and sharing knowledge.
-
-| Platform | Contact |
-| :--- | :--- |
-| Instagram | [@USERNAME_INSTAGRAM](https://www.instagram.com/arumsyfitrii?cnvx=YWo2dmxnZXJ6ZDU5) |
-| Email | [Send me an email](mailto:arumsyafitrii11@gmail.com) |
-| GitHub | [ArumSyafitriPP](https://github.com/ArumSyafitriPP) |
-
----
-
 <div align="center">
 
 ### A Little Reminder
