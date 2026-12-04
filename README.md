@@ -3,7 +3,7 @@
 
 <!-- PERSONAL BANNER -->
 
-<img src="./banner.svg" width="100%" alt="Personal Profile Banner"/>
+<img src="./banner.svg?v=2" width="100%" alt="Personal Profile Banner"/>
 
 <br>
 
