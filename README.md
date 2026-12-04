@@ -20,7 +20,7 @@
 
 ---
 
-## 01 / About Me
+## About Me
 
 Hello, there!
 
@@ -36,7 +36,7 @@ are essential to personal and professional development.
 
 ---
 
-## 02 / Technical Toolkit
+## Technical Toolkit
 
 ### Programming Languages
 
@@ -68,7 +68,7 @@ are essential to personal and professional development.
 
 ---
 
-## 03 / Coding Activity
+## Coding Activity
 
 <div align="center">
 
