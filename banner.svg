@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="400"
+     viewBox="0 0 1200 400">
+
+  <!-- Background -->
+  <rect width="1200" height="400" rx="8" fill="#E9F0E5"/>
+
+  <!-- Pink accent -->
+  <path d="M850 0 H1200 V400 H950 Q720 200 850 0"
+        fill="#F2D1DC"/>
+
+  <!-- Decorative circles -->
+  <circle cx="1000" cy="190" r="140"
+          fill="none" stroke="#A1B5A0"
+          stroke-width="1.5"/>
+
+  <circle cx="1000" cy="190" r="115"
+          fill="none" stroke="#A1B5A0"
+          stroke-width="1"/>
+
+  <!-- Botanical illustration -->
+  <g stroke="#718D74" stroke-width="2.5" fill="#B8D5BA">
+
+    <path d="M935 330 Q960 220 1060 90"
+          fill="none"/>
+
+    <path d="M968 245 Q890 235 900 175
+             Q965 180 968 245"/>
+
+    <path d="M990 205 Q975 130 1020 115
+             Q1045 175 990 205"/>
+
+    <path d="M955 275 Q1020 215 1065 255
+             Q1020 310 955 275"/>
+
+    <path d="M1025 160 Q1030 85 1095 75
+             Q1100 135 1025 160"/>
+
+  </g>
+
+  <!-- Small heading -->
+  <text x="65" y="70"
+        font-family="Arial, sans-serif"
+        font-size="20"
+        letter-spacing="5"
+        fill="#718D74">
+    PERSONAL PROFILE
+  </text>
+
+  <!-- Full name -->
+  <text x="60" y="170"
+        font-family="Georgia, serif"
+        font-size="68"
+        fill="#344D3C">
+    Arum Syafitri
+  </text>
+
+  <text x="60" y="250"
+        font-family="Georgia, serif"
+        font-size="68"
+        fill="#344D3C">
+    Puspita.
+  </text>
+
+  <!-- Pink divider -->
+  <line x1="65" y1="280"
+        x2="185" y2="280"
+        stroke="#C88CA0"
+        stroke-width="5"/>
+
+  <!-- Student information -->
+  <text x="65" y="325"
+        font-family="Arial, sans-serif"
+        font-size="24"
+        letter-spacing="4"
+        fill="#536B58">
+    INFORMATICS STUDENT
+  </text>
+
+  <text x="65" y="360"
+        font-family="Arial, sans-serif"
+        font-size="21"
+        fill="#718D74">
+    Universitas Esa Unggul
+  </text>
+
+</svg>
